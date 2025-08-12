@@ -1,0 +1,56 @@
+{
+  "name": "golang-confluence-linter",
+  "version": "1.0.0",
+  "description": "MCP server that analyzes Go repositories against Confluence coding standards",
+  "author": "Your Name",
+  "license": "MIT",
+  "homepage": "https://github.com/yourusername/golang-confluence-linter",
+  "keywords": ["golang", "lint", "confluence", "code-review", "mcp"],
+  "categories": ["development", "analysis"],
+  "mcpVersion": "2024-11-05",
+  "runtime": {
+    "type": "executable",
+    "command": "./golang-confluence-linter"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "config": {
+    "schema": {
+      "type": "object",
+      "properties": {
+        "confluence_token": {
+          "type": "string",
+          "description": "Confluence API token for authentication",
+          "secret": true
+        }
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "golang_confluence_lint",
+      "description": "Analyze Go repository against Confluence coding standards",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "repository_path": {
+            "type": "string",
+            "description": "Local path to the Go repository to analyze"
+          },
+          "confluence_url": {
+            "type": "string",
+            "description": "Confluence page URL containing Go coding standards"
+          },
+          "confluence_token": {
+            "type": "string",
+            "description": "Confluence API token (optional, can be set via config)"
+          }
+        },
+        "required": ["repository_path", "confluence_url"]
+      }
+    }
+  ]
+}

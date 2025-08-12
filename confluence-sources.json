@@ -1,0 +1,28 @@
+{
+  "sources": [
+    {
+      "key": "go-standards-1",
+      "url": "https://okestro.atlassian.net/wiki/spaces/PCD/pages/2007662919/MNRP-GO-1"
+    },
+    {
+      "key": "go-standards-2",
+      "url": "https://okestro.atlassian.net/wiki/spaces/PCD/pages/2008645802/MNRP-GO-2"
+    },
+    {
+      "key": "security-standards",
+      "url": "https://okestro.atlassian.net/wiki/spaces/SEC/pages/1234567/Security-Standards"
+    },
+    {
+      "key": "testing-standards",
+      "url": "https://okestro.atlassian.net/wiki/spaces/QA/pages/7654321/Testing-Guidelines"
+    },
+    {
+      "key": "performance-standards", 
+      "url": "https://okestro.atlassian.net/wiki/spaces/PERF/pages/9876543/Performance-Guidelines"
+    },
+    {
+      "key": "api-standards",
+      "url": "https://okestro.atlassian.net/wiki/spaces/API/pages/1111111/API-Design-Standards"
+    }
+  ]
+}
