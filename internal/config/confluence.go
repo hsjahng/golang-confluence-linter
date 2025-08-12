@@ -11,24 +11,6 @@ var PredefinedURLs = map[string]string{
 	// Go 기본 코딩 표준
 	"go-standards-1": "https://okestro.atlassian.net/wiki/spaces/PCD/pages/2007662919/MNRP-GO-1",
 	"go-standards-2": "https://okestro.atlassian.net/wiki/spaces/PCD/pages/2008645802/MNRP-GO-2",
-
-	// 보안 관련 표준
-	"security-standards": "https://okestro.atlassian.net/wiki/spaces/SEC/pages/1234567/Security-Standards",
-
-	// 테스팅 가이드라인
-	"testing-standards": "https://okestro.atlassian.net/wiki/spaces/QA/pages/7654321/Testing-Guidelines",
-
-	// 성능 최적화 가이드
-	"performance-standards": "https://okestro.atlassian.net/wiki/spaces/PERF/pages/9876543/Performance-Guidelines",
-
-	// API 설계 표준
-	"api-standards": "https://okestro.atlassian.net/wiki/spaces/API/pages/1111111/API-Design-Standards",
-
-	// 데이터베이스 관련 표준
-	"database-standards": "https://okestro.atlassian.net/wiki/spaces/DB/pages/2222222/Database-Standards",
-
-	// 배포 및 운영 가이드
-	"deployment-standards": "https://okestro.atlassian.net/wiki/spaces/OPS/pages/3333333/Deployment-Guidelines",
 }
 
 // GetURLByKey returns the URL for a given key
